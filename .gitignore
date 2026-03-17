@@ -1,0 +1,20 @@
+# Build output
+bin/
+obj/
+
+# Release zips (built artifacts, not source)
+release/*.zip
+
+# IDE / OS
+.vs/
+*.user
+.idea/
+*.suo
+.DS_Store
+Thumbs.db
+
+# Rider / Resharper
+*.sln.DotSettings.user
+
+# Local build logs
+*.binlog

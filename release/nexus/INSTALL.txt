@@ -1,0 +1,26 @@
+Schedule I QoL Mod v1.0.0
+=========================
+
+REQUIREMENTS
+- MelonLoader 0.7.0 (https://github.com/LavaGang/MelonLoader)
+
+INSTALLATION
+1. Install MelonLoader 0.7.0 for Schedule I if you haven't already
+2. Copy "ScheduleIQoLMod.dll" into your game's Mods folder:
+   [Steam]\steamapps\common\Schedule I\Mods\
+3. Launch the game
+
+HOW TO USE
+- Start a New Game - the QoL Settings panel appears on the left side of the setup screen
+- Adjust sliders, pick a preset, or toggle Safe Mode
+- Click Start Game - your settings are saved to that save file
+- Settings load automatically when you continue a save
+
+CONFIGURATION
+Settings are stored as JSON files:
+- Per-save: [Save Folder]\qol_settings.json
+- Global defaults: [Game]\UserData\ScheduleIQoLMod\qol_settings.json
+You can edit these files directly with any text editor.
+
+UNINSTALL
+Delete ScheduleIQoLMod.dll from your Mods folder. Your save files are not affected.

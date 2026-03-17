@@ -1,0 +1,9 @@
+{
+    "name": "AWGs_Advanced_Settings",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/AWG9/AWGs-Advanced-Settings",
+    "description": "AWG's Advanced Settings — 18 configurable gameplay multipliers for Schedule I. Per-save configs, in-game panel, presets (Vanilla/Casual/Hustle/Chaos), and Safe Mode.",
+    "dependencies": [
+        "LavaGang-MelonLoader-0.7.0"
+    ]
+}
